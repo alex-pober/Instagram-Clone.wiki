@@ -9,7 +9,7 @@
 2. Posts
 * All users can see uploaded posts. (READ)
 * Logged in users can create a new post with an image and a caption. (CREATE)
-* Logged in users can update their existing posts. (UPDATE)
+* Logged in users can update the caption for their existing posts. If they want to change the picture, they will have to delete the post and create a new one. (UPDATE)
 * Logged in users can delete their existing posts. (DELETE)
 
 3. Comments
