@@ -79,7 +79,7 @@ As a registered User, I want to create a comment on any picture posted.
 ### Delete a Comment
 - [ ] A button is available to delete my comment.
 
-## ***Likes***
+## ***Likes Functionality Complete***
 As a registered User, I want to give a like on any picture posted. 
 ### **Acceptance Criteria**
 ### Create a Like
@@ -92,8 +92,7 @@ As a registered User, I want to give a like on any picture posted.
 - [ ] A button is available to unlike any pictured I have already liked.
 
 
-## ***Photo Feed***
-As a registered User, I want to be able to see all the pictures posted by my followed friends. 
+## ***Photo Feed Functionality Complete***
+As a registered User, I want to be able to see all the pictures posted by those I follow.
 ### **Acceptance Criteria**
-### Read Photo Feed 
-- [ ] On my main page as a register user who have followed friends I will be able to see all their pictures ordered by date.
+- [ ] As a logged in user, I will be able to see the posts of those I follow on my home feed, ordered by date.
