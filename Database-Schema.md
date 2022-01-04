@@ -51,3 +51,17 @@
 * `user_id` references `users` table
 * `fauxPost_id` references `fauxposts` table
 * `fauxComment_id` references `fauxcomments` table
+
+## `fauxcomments`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| user_id      | integer   | not null, foreign key |
+| post_id      | integer   | not null              |
+| comment_text | integer   | not null              |
+| created_at   | datetime  | not null              |
+| updated-at   | datetime  | not null              |
+
+* `user_id` references `users` table
+* `post_id` references `fauxposts` table
