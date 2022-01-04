@@ -61,7 +61,7 @@ As a registered User, I want to create a Post, including a picture and caption.
 - [ ] A button is available to edit my post.
 - [ ] A form will be display to edit the caption.
 
-###Delete a Post
+### Delete a Post
 - [ ] A button is available to delete my post.
 
 
