@@ -53,30 +53,30 @@ As a registered User, I want to create a Post, including a picture and caption.
 - [ ] A button is available to create a post
 - [ ] A form will be displayed to add the URL of the picture and the caption. 
 
-## Read a Post
+### Read a Post
 - [ ] The new post will appear in the user profile, and also in the feed of the users who follow me. 
 
-## Edit a Post
+### Edit a Post
 - [ ] A button is available to edit my post.
 - [ ] A form will be display to edit the caption.
 
-## Delete a Post
+### Delete a Post
 - [ ] A button is available to delete my post.
 
 ## ***Comment Functionality Complete***
 As a registered User, I want to create a comment on any picture posted. 
 ### **Acceptance Criteria**
-## Create a Comment
+### Create a Comment
 - [ ] A text area is available to comment on any picture.
 
-## Read Comments
+### Read Comments
 - [ ] My new comment will appear on the top of the picture’s comment section.
 
-## Edit a Comment
+### Edit a Comment
 - [ ] A button is available to edit comments that I have made.
 - [ ] An input box will be displayed to edit the comment I want to change.
 
-## Delete a Comment
+### Delete a Comment
 - [ ] A button is available to delete my comment.
 
 ## ***Likes***
