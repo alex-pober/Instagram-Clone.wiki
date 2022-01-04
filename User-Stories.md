@@ -79,4 +79,13 @@ As a registered User, I want to create a comment on any picture posted.
 ## Delete a Comment
 - [ ] A button is available to delete my comment.
 
+## *** Likes ***
+As a registered User, I want to give a like on any picture posted. 
+### **Acceptance Criteria**
+### Create a Like
+- [ ] An on/off like button is available to give a like to any picture posted in the small and large version of it.
+### Read Like
+- [ ] Likes counter will appear on the bottom of the picture, after the caption.
+###Delete a Like
+- [ ] A button is available to delete my like on any pictured I liked.
 
