@@ -49,7 +49,7 @@ As an unregistered user, I can use a Demo Account so that I can use the applicat
 ## ***Post Functionality Complete***
 As a registered User, I want to create a Post, including a picture and caption. 
 ### **Acceptance Criteria**
-## Create a Post
+### Create a Post
 - [ ] A button is available to create a post
 - [ ] A form will be displayed to add the URL of the picture and the caption. 
 
