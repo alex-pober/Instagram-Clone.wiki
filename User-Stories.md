@@ -96,3 +96,12 @@ As a registered User, I want to give a like on any picture posted.
 As a registered User, I want to be able to see all the pictures posted by those I follow.
 ### **Acceptance Criteria**
 - [ ] As a logged in user, I will be able to see the posts of those I follow on my home feed, ordered by date.
+
+## *** Follow ***
+As a registered User, I want to follow another user profile and see their posts. 
+### **Acceptance Criteria**
+### Create a Follow
+- [ ] An on/off follow button is available to any user on the platform.
+- [ ] Followed users posts will be displayed on my main page (Photo Feed).
+###Delete a Follow
+- [ ] A button is available to unfollow any followed user.
