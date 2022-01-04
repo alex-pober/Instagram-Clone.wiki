@@ -1,5 +1,4 @@
-# ***Sign Up***
-## **User Story**
+## ***Sign Up***
 As an unregistered User, I want to create an account using a sign-up form. 
 ### **Acceptance Criteria**
 ### When I am on /signup page:
@@ -15,8 +14,7 @@ As an unregistered User, I want to create an account using a sign-up form.
  
 
 
-# ***Login Functionality***
-## **User Story**
+## ***Login Functionality***
 As a User, I want to login with my previously created account so I can use the website via /login form. 
 ### **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log In (only when not already logged in).
@@ -31,8 +29,7 @@ As a User, I want to login with my previously created account so I can use the w
 
 
 
-# ***Logout Functionality Complete***
-## **User Story**
+## ***Logout Functionality Complete***
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
 ### **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log Out (only when logged in)
@@ -42,8 +39,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 
 
-# ***Logout Functionality Complete***
-## **User Story**
+## ***Logout Functionality Complete***
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
 ### **Acceptance Criteria**
 - [ ] A link/button appears in the user display menu for Log Out (only when logged in).
@@ -53,8 +49,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 
 
-# ***Demo Login Functionality Complete***
-## **User Story**
+## ***Demo Login Functionality Complete***
 As an unregistered, I can use a Demo Account so that I can use the application without having to use the signup form.  
 ### **Acceptance Criteria**
 - [ ] A link/button appears in the /login Form titled “Demo Login”  (only when logged out).
