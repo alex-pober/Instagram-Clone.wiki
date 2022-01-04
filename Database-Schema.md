@@ -20,7 +20,7 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | imgURL      | string    | not null              |
-| caption     | string    |               |
+| caption     | string    |                       |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
