@@ -39,7 +39,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 
 ## ***Demo Login Functionality Complete***
-As an unregistered, I can use a Demo Account so that I can use the application without having to use the signup form.  
+As an unregistered user, I can use a Demo Account so that I can use the application without having to use the signup form.  
 ### **Acceptance Criteria**
 - [ ] A link/button appears in the /login Form titled “Demo Login”  (only when logged out).
 - [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
