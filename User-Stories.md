@@ -97,7 +97,7 @@ As a registered User, I want to be able to see all the pictures posted by those 
 ### **Acceptance Criteria**
 - [ ] As a logged in user, I will be able to see the posts of those I follow on my home feed, ordered by date.
 
-## *** Follow ***
+## ***Follow Functionality Complete***
 As a registered User, I want to follow another user profile and see their posts. 
 ### **Acceptance Criteria**
 ### Create a Follow
