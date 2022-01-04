@@ -91,3 +91,9 @@ As a registered User, I want to give a like on any picture posted.
 ### Unlike
 - [ ] A button is available to unlike any pictured I have already liked.
 
+
+## ***Photo Feed***
+As a registered User, I want to be able to see all the pictures posted by my followed friends. 
+### **Acceptance Criteria**
+### Read Photo Feed 
+- [ ] On my main page as a register user who have followed friends I will be able to see all their pictures ordered by date.
