@@ -46,7 +46,7 @@ As an unregistered user, I can use a Demo Account so that I can use the applicat
 - [ ] The user is redirected as if they successfully completed the Log In form.
 
 
-## ***Post***
+## ***Post Functionality Complete***
 As a registered User, I want to create a Post, including a picture and caption. 
 ### **Acceptance Criteria**
 ### Create a Post
