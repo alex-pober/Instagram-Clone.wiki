@@ -46,13 +46,12 @@ As an unregistered user, I can use a Demo Account so that I can use the applicat
 - [ ] The user is redirected as if they successfully completed the Log In form.
 
 
-
 ## *** Post ***
 As a registered User, I want to create a Post, including a picture and caption. 
 ### **Acceptance Criteria**
 ### Create a Post
 - [ ] A button is available to create a post
-- [ ] A form will be display to add the URL of the picture and the caption. 
+- [ ] A form will be displayed to add the URL of the picture and the caption. 
 
 ### Read a Post
 - [ ] The new post will appear in the user profile, and also in the feed of the users who follow me. 
