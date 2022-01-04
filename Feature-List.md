@@ -27,9 +27,3 @@
 * Logged in users can see their personalized feed with content just from people they follow.
 * If the user is not logged in, they're redirected to sign-in.
 
-## ***Photo Feed***
-As a registered User, I want to be able to see all the pictures posted by my followed friends. 
-### **Acceptance Criteria**
-### Read Photo Feed 
-- [ ] On my main page as a register user who have followed friends I will be able to see all their pictures ordered by date.
-
