@@ -63,17 +63,20 @@ As a registered User, I want to create a Post, including a picture and caption.
 ## Delete a Post
 - [ ] A button is available to delete my post.
 
-## *** Comments ***
-As a registered User, I want to create a Comment on any picture posted. 
+## ***Comment Functionality Complete***
+As a registered User, I want to create a comment on any picture posted. 
 ### **Acceptance Criteria**
-### Create a Comment
-- [ ] A text area is available to create a comment in any picture posted in the small and large version of it.
-### Read Comments
-- [ ] The new comment will appear on the top of the picture’s comment section.
-### Edit a Comment
+## Create a Comment
+- [ ] A text area is available to comment on any picture.
+
+## Read Comments
+- [ ] My new comment will appear on the top of the picture’s comment section.
+
+## Edit a Comment
 - [ ] A button is available to edit comments that I have made.
-- [ ] An input box will be display to edit the comments.
-###Delete a Comment
+- [ ] An input box will be displayed to edit the comment I want to change.
+
+## Delete a Comment
 - [ ] A button is available to delete my comment.
 
 
