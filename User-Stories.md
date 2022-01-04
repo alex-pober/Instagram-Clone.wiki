@@ -79,7 +79,7 @@ As a registered User, I want to create a comment on any picture posted.
 ## Delete a Comment
 - [ ] A button is available to delete my comment.
 
-## *** Likes ***
+## ***Likes***
 As a registered User, I want to give a like on any picture posted. 
 ### **Acceptance Criteria**
 ### Create a Like
