@@ -47,3 +47,22 @@ As an unregistered user, I can use a Demo Account so that I can use the applicat
 
 
 
+## *** Post ***
+As a registered User, I want to create a Post, including a picture and caption. 
+### **Acceptance Criteria**
+### Create a Post
+- [ ] A button is available to create a post
+- [ ] A form will be display to add the URL of the picture and the caption. 
+
+### Read a Post
+- [ ] The new post will appear in the user profile, and also in the feed of the users who follow me. 
+
+### Edit a Post
+- [ ] A button is available to edit my post.
+- [ ] A form will be display to edit the caption.
+
+###Delete a Post
+- [ ] A button is available to delete my post.
+
+
+
