@@ -1,4 +1,5 @@
 ## Table of Contents
 
  - [Feature List](./feature-list)
- - [User Stores](./user-stories)
+ - [User Stories](./user-stories)
+ - [Database Schema](./database-schema)
