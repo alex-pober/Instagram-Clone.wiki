@@ -11,7 +11,7 @@
 | created_at      | datetime  | not null                  |
 | updated-at      | datetime  | not null                  |
 
-## `fauxposts`
+## `posts`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -24,7 +24,7 @@
 
 * `user_id` references `users` table
 
-## `fauxfollows`
+## `follows`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -37,7 +37,7 @@
 * `userId` references `users` table
 * `fauxfollow_id` references `fauxfollows` table
 
-## `fauxlikes`
+## `likes`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -50,7 +50,7 @@
 * `fauxPost_id` references `fauxposts` table
 * `fauxComment_id` references `fauxcomments` table
 
-## `fauxcomments`
+## `comments`
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
