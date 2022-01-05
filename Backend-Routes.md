@@ -30,7 +30,7 @@ This instagram clone uses the following API routes to update and render user-cre
 ## Follows
 * A logged in user can follow or unfollow another user.
   * `POST /api/users/:id/follows`
-  * `DELETE/api/users/:id/follows/:followId`
+  * `DELETE/api/users/:id/follows`
 
 
 
