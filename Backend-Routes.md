@@ -3,7 +3,7 @@
 This instagram clone uses the following API routes to update and render user-created posts for a dynamic, interactive, and seamless social experience.
 
 ## Posts
-* A logged in user can create a new post, which will then appear in their followers' feeds. 
+* A logged in user can create a new post, which will then appear in their follower's feeds. 
   * `POST /api/posts`
 
 * That user can also update, delete, and view that individual post.
