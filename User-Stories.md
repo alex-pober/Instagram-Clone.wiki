@@ -103,5 +103,5 @@ As a registered User, I want to follow another user profile and see their posts.
 ### Create a Follow
 - [ ] An on/off follow button is available to any user on the platform.
 - [ ] Followed users posts will be displayed on my main page (Photo Feed).
-###Delete a Follow
+### Delete a Follow
 - [ ] A button is available to unfollow any followed user.
