@@ -5,4 +5,4 @@
  - [Database Schema](./database-schema)
  - [Frontend Routes](./frontend-routes)
  - [Backend Routes](./backend-routes)
- - [Example Redux State](./example-redux-state)
+ - [Redux State](./redux-state)
