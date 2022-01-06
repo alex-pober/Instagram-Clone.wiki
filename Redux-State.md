@@ -1,4 +1,4 @@
-# Example Redux State
+# Redux State
 
 ```javascript
 {
