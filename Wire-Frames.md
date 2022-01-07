@@ -1,0 +1,6 @@
+![Landing Page](https://imgur.com/seN4I15)
+![Feed](https://imgur.com/oXTpkQi)
+![User Profile](https://imgur.com/y1jvrQM)
+![Single Post](https://imgur.com/BAZv32E)
+![Create Post](https://imgur.com/IJpTCkt)
+![Account Info](https://imgur.com/2MTZmim)
