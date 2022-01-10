@@ -35,20 +35,20 @@
 | updated_at  | datetime  | not null              |
 
 * `userId` references `users` table
-* `fauxfollow_id` references `fauxfollows` table
+* `follow_id` references `fauxfollows` table
 
 ## `likes`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| fauxpost_id   | integer   | indexed, foreign key           |
+| post_id       | integer   | indexed, foreign key           |
 | user_id       | integer   | not null, indexed, foreign key |
-| fauxCommentId | integer   | indexed, foreign key           |
+| comment_id    | integer   | indexed, foreign key           |
 
 * `user_id` references `users` table
-* `fauxPost_id` references `fauxposts` table
-* `fauxComment_id` references `fauxcomments` table
+* `post_id` references `posts` table
+* `comment_id` references `comments` table
 
 ## `comments`
 
