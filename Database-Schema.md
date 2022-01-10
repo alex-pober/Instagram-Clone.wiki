@@ -5,7 +5,7 @@
 | id              | integer   | not null, primary key     |
 | name            | integer   | not null    |
 | username        | string    | not null, unique          |
-| profilURL       | string    | not null, unique          |
+| profilURL       | string    | not null       |
 | email           | string    | not null, indexed, unique |
 | hashed_password | string    | not null, indexed, unique |
 | bio             | string    |                |
