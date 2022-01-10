@@ -6,10 +6,10 @@
 | name            | integer   | not null, primary key     |
 | username        | string    | not null, unique          |
 | email           | string    | not null, indexed, unique |
-| hashed-password | string    | not null, indexed, unique |
+| hashed_password | string    | not null, indexed, unique |
 | bio             | string    | not null,                 |
 | created_at      | datetime  | not null                  |
-| updated-at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `posts`
 
@@ -20,7 +20,7 @@
 | imgURL      | string    | not null              |
 | caption     | string    |                       |
 | created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `user_id` references `users` table
 
@@ -32,7 +32,7 @@
 | user_id     | integer   | not null, foreign key |
 | follow_id   | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `userId` references `users` table
 * `fauxfollow_id` references `fauxfollows` table
