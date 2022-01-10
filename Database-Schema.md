@@ -3,7 +3,7 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| name            | integer   | not null, primary key     |
+| name            | integer   | not null    |
 | username        | string    | not null, unique          |
 | profilURL       | string    | not null, unique          |
 | email           | string    | not null, indexed, unique |
