@@ -35,7 +35,7 @@
 | updated_at  | datetime  | not null              |
 
 * `userId` references `users` table
-* `follow_id` references `follows` table
+* `follow_id` references `users` table
 
 ## `likes`
 
