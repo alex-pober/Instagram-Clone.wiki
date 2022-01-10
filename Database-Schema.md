@@ -6,8 +6,8 @@
 | name            | integer   | not null    |
 | username        | string    | not null, unique          |
 | profilURL       | string    | not null       |
-| email           | string    | not null, indexed, unique |
-| hashed_password | string    | not null, indexed, unique |
+| email           | string    | not null, unique |
+| hashed_password | string    | not null, unique |
 | bio             | string    |                |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
