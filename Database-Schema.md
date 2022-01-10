@@ -7,7 +7,7 @@
 | username        | string    | not null, unique          |
 | email           | string    | not null, indexed, unique |
 | hashed_password | string    | not null, indexed, unique |
-| bio             | string    | not null,                 |
+| bio             | string    |                |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
