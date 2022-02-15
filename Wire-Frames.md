@@ -7,6 +7,5 @@
 ## Single Post
 ![Single Post](https://i.imgur.com/BAZv32E.png)
 ## Create Post
-![Create Post](https://i.imgur.com/IJpTCkt.png)
-## Account Info
-![Account Info](https://i.imgur.com/2MTZmim.png)
+![Create Post](https://github.com/droid97/fp-wa/blob/main/Screen%20Shot%202022-02-15%20at%2010.56.14.png)
+
